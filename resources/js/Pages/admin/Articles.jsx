@@ -219,7 +219,7 @@ const Articles = () => {
                     onClick={clearFilters}
                     className="w-full bg-gray-500 text-white px-4 py-2 rounded hover:bg-gray-600 transition-colors"
                   >
-                    Clear Filters
+                    Clear Filter
                   </button>
                 </div>
               </div>
